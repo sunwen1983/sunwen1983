@@ -8,6 +8,15 @@ Senior Software Engineer — backend systems & AI agent infrastructure. I build 
 
 ## 🔭 What I'm building now
 
+### [Antastic: Idle Ant Colony](https://github.com/sunwen1983/antastic) — an idle game 🐜
+
+A browser idle / clicker game: hatch Worker, Scout and Soldier ants, dig four underground chambers, discover 8 rare mutant ants, and migrate for Royal Jelly. Offline earnings up to 8 hours, autosave, zero backend — a single 66 KB HTML file.
+
+![Stars](https://img.shields.io/github/stars/sunwen1983/antastic?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/antastic?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/antastic?style=flat-square)
+
+- 🎮 Submitted to CrazyGames Nov 28, 2026 — awaiting review (Game ID 189206)
+- ⚡ From idea to submission in one morning
+
 ### [mcpgate](https://github.com/sunwen1983/mcpgate) — MCP production gateway in Go
 
 MCP servers are easy to write; the production layer around them didn't exist, so I built it: API-key auth, per-key rate limiting, response caching, circuit breakers, Prometheus metrics, and stdio mode for Claude Desktop / IDEs.
@@ -22,6 +31,14 @@ MCP servers are easy to write; the production layer around them didn't exist, so
 Building for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) (Cognizant × MIT NANDA × Mozilla × AWS, $10k prizes, deadline Jan 11, 2027): agents from different websites discover, verify, and team up live in the browser — with mcpgate as the MCP tool backend.
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/agent-bazaar?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/agent-bazaar?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/agent-bazaar?style=flat-square)
+
+### [PileUp](https://github.com/sunwen1983/pileup) — messy pile in, action plan out
+
+Dump a mixed multimodal pile (photos, screenshots, notes, links) in, get a structured action plan out. Three Muse Ember agents: classify, extract, plan.
+
+![Stars](https://img.shields.io/github/stars/sunwen1983/pileup?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/pileup?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/pileup?style=flat-square)
+
+- 🏆 Submitted to the Meta Muse Ember Hackathon 2026 (Cerebral Valley); judging Dec 3–6, winners Dec 7
 
 ### HeimdallOps — AI incident investigator
 
