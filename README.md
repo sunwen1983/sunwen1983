@@ -8,13 +8,22 @@ Senior Software Engineer — backend systems & AI agent infrastructure. I build 
 
 ## 🔭 What I'm building now
 
+### [Merge Attic — Cozy Antique Shop](https://github.com/sunwen1983/merge-attic) — a merge + idle game 🏺
+
+Grandma Rose left you her dusty attic. Merge matching antiques through 3 lines × 6 tiers, fill collectors' orders, hire idle helpers, and chase 2% golden variants (5× value, 18-piece collection). Offline earnings up to 8 hours, a 6-chapter shop story, and a procedural music-box soundtrack — all in one self-contained HTML file.
+
+![Stars](https://img.shields.io/github/stars/sunwen1983/merge-attic?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/merge-attic?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/merge-attic?style=flat-square)
+
+- 🎮 Play it on [itch.io](https://sunwen1983.itch.io/merge-attic-cozy-antique-shop) · submitted to CrazyGames Nov 30, 2026 — awaiting review
+- ⚡ Built Nov 30, 2026 from the lessons of Antastic's two rejections
+
 ### [Antastic: Idle Ant Colony](https://github.com/sunwen1983/antastic) — an idle game 🐜
 
 A browser idle / clicker game: hatch Worker, Scout and Soldier ants, dig four underground chambers, discover 8 rare mutant ants, and migrate for Royal Jelly. Offline earnings up to 8 hours, autosave, zero backend — a single 66 KB HTML file.
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/antastic?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/antastic?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/antastic?style=flat-square)
 
-- 🎮 Submitted to CrazyGames Nov 28, 2026 — awaiting review (Game ID 189206)
+- 🎮 Submitted to CrazyGames Nov 28, 2026 — didn't pass review twice (Nov 29 + 30, generic feedback, no specifics); parked for now
 - ⚡ From idea to submission in one morning
 
 ### [mcpgate](https://github.com/sunwen1983/mcpgate) — MCP production gateway in Go
@@ -23,7 +32,7 @@ MCP servers are easy to write; the production layer around them didn't exist, so
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/mcpgate?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/mcpgate?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/mcpgate?style=flat-square)
 
-- 🚀 v0.1.0 released Nov 2026 · 210 tests, CI green
+- 🚀 v0.3.0 released Dec 1, 2026 · CI green
 - 📚 Listed in [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · [Glama](https://glama.ai/mcp/servers/sunwen1983/mcpgate) · [freemcp.space](https://freemcp.space/wensun1217/mcpgate) (verified ✅)
 
 ### [agent-bazaar](https://github.com/sunwen1983/agent-bazaar) — a browser agent marketplace
