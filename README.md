@@ -23,8 +23,7 @@ A browser idle / clicker game: hatch Worker, Scout and Soldier ants, dig four un
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/antastic?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/antastic?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/antastic?style=flat-square)
 
-- 🎮 Submitted to CrazyGames Nov 28, 2026 — didn't pass review twice (Nov 29 + 30, generic feedback, no specifics); parked for now
-- ⚡ From idea to submission in one morning
+- ⚡ From idea to submission in one morning · parked for now
 
 ### [mcpgate](https://github.com/sunwen1983/mcpgate) — MCP production gateway in Go
 
