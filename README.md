@@ -14,7 +14,7 @@ Grandma Rose left you her dusty attic. Merge matching antiques through 3 lines �
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/merge-attic?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/merge-attic?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/merge-attic?style=flat-square)
 
-- 🎮 Play it on [itch.io](https://sunwen1983.itch.io/merge-attic-cozy-antique-shop) · submitted to CrazyGames Nov 30, 2026 — awaiting review
+- 🎮 Play it on [itch.io](https://sunwen1983.itch.io/merge-attic-cozy-antique-shop) · v6 live Dec 7, 2026 · CrazyGames declined Dec 2, 2026
 - ⚡ Built Nov 30, 2026 from the lessons of Antastic's two rejections
 
 ### [Antastic: Idle Ant Colony](https://github.com/sunwen1983/antastic) — an idle game 🐜
@@ -32,7 +32,7 @@ MCP servers are easy to write; the production layer around them didn't exist, so
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/mcpgate?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/mcpgate?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/mcpgate?style=flat-square)
 
-- 🚀 v0.3.0 released Dec 1, 2026 · CI green
+- 🚀 v0.3.2 released Dec 8, 2026 · Cloud live at [mcpgate-cloud.fly.dev](https://mcpgate-cloud.fly.dev) (multi-tenant gateway, GitHub OAuth) · published on the MCP Registry · one-line install on [HOL](https://hol.org/registry/plugins/sunwen1983%2Fmcpgate)
 - 📚 Listed in [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · [Glama](https://glama.ai/mcp/servers/sunwen1983/mcpgate) · [freemcp.space](https://freemcp.space/wensun1217/mcpgate) (verified ✅)
 
 ### [agent-bazaar](https://github.com/sunwen1983/agent-bazaar) — a browser agent marketplace
@@ -47,7 +47,7 @@ Dump a mixed multimodal pile (photos, screenshots, notes, links) in, get a struc
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/pileup?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/pileup?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/pileup?style=flat-square)
 
-- 🏆 Submitted to the Meta Muse Ember Hackathon 2026 (Cerebral Valley); judging Dec 3–6, winners Dec 7
+- 🏆 Submitted to the Meta Muse Ember Hackathon 2026 (Cerebral Valley); did not win (winners announced Dec 7)
 
 ### HeimdallOps — AI incident investigator
 
