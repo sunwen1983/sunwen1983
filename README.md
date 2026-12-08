@@ -14,7 +14,7 @@ Grandma Rose left you her dusty attic. Merge matching antiques through 3 lines �
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/merge-attic?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/merge-attic?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/merge-attic?style=flat-square)
 
-- 🎮 Play it on [itch.io](https://sunwen1983.itch.io/merge-attic-cozy-antique-shop) · v6 live Dec 7, 2026 · CrazyGames declined Dec 2, 2026
+- 🎮 Play it on [itch.io](https://sunwen1983.itch.io/merge-attic-cozy-antique-shop) · v6 live Dec 7, 2026
 - ⚡ Built Nov 30, 2026 from the lessons of Antastic's two rejections
 
 ### [Antastic: Idle Ant Colony](https://github.com/sunwen1983/antastic) — an idle game 🐜
@@ -40,14 +40,6 @@ MCP servers are easy to write; the production layer around them didn't exist, so
 Building for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) (Cognizant × MIT NANDA × Mozilla × AWS, $10k prizes, deadline Jan 11, 2027): agents from different websites discover, verify, and team up live in the browser — with mcpgate as the MCP tool backend.
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/agent-bazaar?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/agent-bazaar?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/agent-bazaar?style=flat-square)
-
-### [PileUp](https://github.com/sunwen1983/pileup) — messy pile in, action plan out
-
-Dump a mixed multimodal pile (photos, screenshots, notes, links) in, get a structured action plan out. Three Muse Ember agents: classify, extract, plan.
-
-![Stars](https://img.shields.io/github/stars/sunwen1983/pileup?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/pileup?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/pileup?style=flat-square)
-
-- 🏆 Submitted to the Meta Muse Ember Hackathon 2026 (Cerebral Valley); did not win (winners announced Dec 7)
 
 ### HeimdallOps — AI incident investigator
 
