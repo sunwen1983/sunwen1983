@@ -14,8 +14,8 @@ Grandma Rose left you her dusty attic. Merge matching antiques through 3 lines �
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/merge-attic?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/merge-attic?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/merge-attic?style=flat-square)
 
-- 🎮 Play it on [itch.io](https://sunwen1983.itch.io/merge-attic-cozy-antique-shop) · v6 live Dec 7, 2026
-- ⚡ Built Nov 30, 2026 from the lessons of Antastic's two rejections
+- 🎮 Play it on [itch.io](https://sunwen1983.itch.io/merge-attic-cozy-antique-shop) · v7 live Dec 12, 2026 · free, tips open
+- ⚡ Built with AI agents, iterated from player feedback — clerk haggling, drag-and-drop merging, save codes
 
 ### [Antastic: Idle Ant Colony](https://github.com/sunwen1983/antastic) — an idle game 🐜
 
