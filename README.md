@@ -32,8 +32,13 @@ MCP servers are easy to write; the production layer around them didn't exist, so
 ![Stars](https://img.shields.io/github/stars/sunwen1983/mcpgate?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/mcpgate?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/mcpgate?style=flat-square)
 
 - 🚀 v0.3.2 released Dec 8, 2026 · Cloud live at [mcpgate-cloud.fly.dev](https://mcpgate-cloud.fly.dev) (multi-tenant gateway, GitHub OAuth) · published on the MCP Registry · one-line install on [HOL](https://hol.org/registry/plugins/sunwen1983%2Fmcpgate)
-- 🖥️ Web console shipped Dec 15, 2026 — live backends, circuit breakers, cache hit rates and per-key traffic, folded from the same counters as `/metrics`
 - 📚 Listed in [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · [Glama](https://glama.ai/mcp/servers/sunwen1983/mcpgate) · [freemcp.space](https://freemcp.space/wensun1217/mcpgate) (verified ✅)
+
+### [ProofGate](https://github.com/sunwen1983/proofgate) — SMT-verified contracts for AI agent tool calls
+
+Rattle proves code correct at the language level; ProofGate verifies agent tool contracts at runtime. Write `requires`/`ensures`, Z3 checks whether any input can violate them — UNSAT means verified for all inputs, SAT returns a concrete counterexample. Sibling of mcpgate: mcpgate routes agent traffic, ProofGate verifies its correctness.
+
+![Stars](https://img.shields.io/github/stars/sunwen1983/proofgate?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/proofgate?style=flat-square)
 
 ### [agent-bazaar](https://github.com/sunwen1983/agent-bazaar) — a browser agent marketplace
 
@@ -41,13 +46,9 @@ Building for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpo
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/agent-bazaar?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/agent-bazaar?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/agent-bazaar?style=flat-square)
 
-### [HeimdallOps](https://www.wheema.ai) — AI incident investigator
+### HeimdallOps — AI incident investigator
 
-Co-building with friends: an AI that investigates production incidents end to end — audit, playbook, knowledge graph, remediation. Landing page live at [wheema.ai](https://www.wheema.ai). (Private repo.)
-
-### [Memory Garden](https://github.com/sunwen1983/memory-garden) — a garden that remembers 🌸
-
-Family photos and voice memos planted in a garden that grows with the seasons: a photo becomes a flowering shrub (bloom color drawn from the image), a voice memo becomes tall grass with wind chimes. The whole scene renders in Canvas as watercolor on cold-press paper — pigment granulating into paper valleys, highlights left as reserved paper white. Building for the AWS Amplify hackathon; 14 years of landscape design, finally in software.
+Co-building with friends: an AI that investigates production incidents end to end — audit, playbook, knowledge graph, remediation. (Private repo.)
 
 ### AI Interview Coach — AI mock interviews, monetization-first
 
@@ -73,7 +74,6 @@ AI mock interviews with follow-ups, rubric scoring, and weak-point tracking. Bil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wen-sun-8b27aa67)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:wen.sun1217@gmail.com)
-[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=flat-square&logo=fiverr&logoColor=white)](https://www.fiverr.com/sunwen1983) — custom MCP servers, AI agent automation, reliable API integrations
 
 ---
 
