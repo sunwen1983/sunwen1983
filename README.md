@@ -6,24 +6,9 @@ Senior Software Engineer — backend systems & AI agent infrastructure. I build 
 
 📍 Austin, TX &nbsp;·&nbsp; 💼 Open to senior backend / AI infra roles (remote)
 
+**Now:** shipping mcpgate Cloud, and building [agent-bazaar](https://github.com/sunwen1983/agent-bazaar) for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) (Cognizant × MIT NANDA × Mozilla × AWS, deadline Jan 11, 2027).
+
 ## 🔭 What I'm building now
-
-### [Merge Attic — Cozy Antique Shop](https://github.com/sunwen1983/merge-attic) — a merge + idle game 🏺
-
-Grandma Rose left you her dusty attic. Merge matching antiques through 3 lines × 6 tiers, fill collectors' orders, hire idle helpers, and chase 2% golden variants (5× value, 18-piece collection). Offline earnings up to 8 hours, a 6-chapter shop story, and a procedural music-box soundtrack — all in one self-contained HTML file.
-
-![Stars](https://img.shields.io/github/stars/sunwen1983/merge-attic?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/merge-attic?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/merge-attic?style=flat-square)
-
-- 🎮 Play it on [itch.io](https://sunwen1983.itch.io/merge-attic-cozy-antique-shop) · v7 live Dec 12, 2026 · free, tips open
-- ⚡ Built with AI agents, iterated from player feedback — clerk haggling, drag-and-drop merging, save codes
-
-### [Antastic: Idle Ant Colony](https://github.com/sunwen1983/antastic) — an idle game 🐜
-
-A browser idle / clicker game: hatch Worker, Scout and Soldier ants, dig four underground chambers, discover 8 rare mutant ants, and migrate for Royal Jelly. Offline earnings up to 8 hours, autosave, zero backend — a single 66 KB HTML file.
-
-![Stars](https://img.shields.io/github/stars/sunwen1983/antastic?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/antastic?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/antastic?style=flat-square)
-
-- ⚡ From idea to submission in one morning · parked for now
 
 ### [mcpgate](https://github.com/sunwen1983/mcpgate) — MCP production gateway in Go
 
@@ -31,7 +16,7 @@ MCP servers are easy to write; the production layer around them didn't exist, so
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/mcpgate?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/mcpgate?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/mcpgate?style=flat-square)
 
-- 🚀 v0.3.2 released Dec 8, 2026 · Cloud live at [mcpgate-cloud.fly.dev](https://mcpgate-cloud.fly.dev) (multi-tenant gateway, GitHub OAuth) · published on the MCP Registry · one-line install on [HOL](https://hol.org/registry/plugins/sunwen1983%2Fmcpgate)
+- 🚀 Cloud live at [mcpgate-cloud.fly.dev](https://mcpgate-cloud.fly.dev) (multi-tenant gateway, GitHub OAuth) · published on the MCP Registry · one-line install on [HOL](https://hol.org/registry/plugins/sunwen1983%2Fmcpgate)
 - 📚 Listed in [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · [Glama](https://glama.ai/mcp/servers/sunwen1983/mcpgate) · [freemcp.space](https://freemcp.space/wensun1217/mcpgate) (verified ✅)
 
 ### [ProofGate](https://github.com/sunwen1983/proofgate) — SMT-verified contracts for AI agent tool calls
@@ -42,7 +27,7 @@ Rattle proves code correct at the language level; ProofGate verifies agent tool 
 
 ### [agent-bazaar](https://github.com/sunwen1983/agent-bazaar) — a browser agent marketplace
 
-Building for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) (Cognizant × MIT NANDA × Mozilla × AWS, $10k prizes, deadline Jan 11, 2027): agents from different websites discover, verify, and team up live in the browser — with mcpgate as the MCP tool backend.
+Agents from different websites discover, verify, and team up live in the browser — with mcpgate as the MCP tool backend. Building for the Open Agentic Web Challenge (deadline Jan 11, 2027).
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/agent-bazaar?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/agent-bazaar?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/agent-bazaar?style=flat-square)
 
@@ -53,6 +38,25 @@ Co-building with friends: an AI that investigates production incidents end to en
 ### AI Interview Coach — AI mock interviews, monetization-first
 
 AI mock interviews with follow-ups, rubric scoring, and weak-point tracking. Bilingual by design: English questions, Chinese feedback. (Private repo, in active development.)
+
+## 🎮 Side quests
+
+### [Merge Attic — Cozy Antique Shop](https://github.com/sunwen1983/merge-attic) — a merge + idle game 🏺
+
+Grandma Rose left you her dusty attic. Merge matching antiques through 3 lines × 6 tiers, fill collectors' orders, hire idle helpers, and chase 2% golden variants (5× value, 18-piece collection). Offline earnings up to 8 hours, a 6-chapter shop story, and a procedural music-box soundtrack — all in one self-contained HTML file.
+
+![Stars](https://img.shields.io/github/stars/sunwen1983/merge-attic?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/merge-attic?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/merge-attic?style=flat-square)
+
+- 🎮 Play it on [itch.io](https://sunwen1983.itch.io/merge-attic-cozy-antique-shop) · free, tips open
+- ⚡ Built with AI agents, iterated from player feedback — clerk haggling, drag-and-drop merging, save codes
+
+### [Antastic: Idle Ant Colony](https://github.com/sunwen1983/antastic) — an idle game 🐜
+
+A browser idle / clicker game: hatch Worker, Scout and Soldier ants, dig four underground chambers, discover 8 rare mutant ants, and migrate for Royal Jelly. Offline earnings up to 8 hours, autosave, zero backend — a single 66 KB HTML file.
+
+![Stars](https://img.shields.io/github/stars/sunwen1983/antastic?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/antastic?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/antastic?style=flat-square)
+
+- ⚡ From idea to submission in one morning
 
 ## 🛠️ Stack
 
@@ -68,12 +72,16 @@ AI mock interviews with follow-ups, rubric scoring, and weak-point tracking. Bil
 
 ## 📊 GitHub stats
 
+![Wen's GitHub stats](https://github-readme-stats.vercel.app/api?username=sunwen1983&show_icons=true&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sunwen1983&layout=compact&hide_border=true)
+
 ![GitHub streak](https://streak-stats.demolab.com?user=sunwen1983&hide_border=true)
 
 ## 📫 Reach me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wen-sun-8b27aa67)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:wen.sun1217@gmail.com)
+[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/sunwen1983)
 
 ---
 
