@@ -6,7 +6,7 @@ Senior Software Engineer — backend systems & AI agent infrastructure. I build 
 
 📍 Austin, TX &nbsp;·&nbsp; 💼 Open to senior backend / AI infra roles (remote)
 
-**Now:** shipping mcpgate Cloud, and building [agent-bazaar](https://github.com/sunwen1983/agent-bazaar) for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) (Cognizant × MIT NANDA × Mozilla × AWS, deadline Jan 11, 2027).
+**Now:** mcpgate Cloud is live with paid plans; shipping the Gate universe (mcpgate · ProofGate · AuditGate) and Cognitive Gym, plus [agent-bazaar](https://github.com/sunwen1983/agent-bazaar) for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) (deadline Jan 11, 2027).
 
 ## 🔭 What I'm building now
 
@@ -24,6 +24,14 @@ MCP servers are easy to write; the production layer around them didn't exist, so
 Rattle proves code correct at the language level; ProofGate verifies agent tool contracts at runtime. Write `requires`/`ensures`, Z3 checks whether any input can violate them — UNSAT means verified for all inputs, SAT returns a concrete counterexample. Sibling of mcpgate: mcpgate routes agent traffic, ProofGate verifies its correctness.
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/proofgate?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/proofgate?style=flat-square)
+
+### [AuditGate](https://github.com/sunwen1983/auditgate) — free MCP/skills supply-chain scanner
+
+One command finds what your AI agent can do that nobody approved: write-access database servers with no confirmation gate, plaintext API keys in MCP configs, shell access hiding in innocent servers, unpinned packages, skill instructions that tell the agent to hide actions from you. Apache-2.0, CI-friendly exit codes, secrets redacted.
+
+### [Cognitive Gym](https://github.com/sunwen1983/cognitive-gym) — AI that refuses to think for you
+
+Daily Socratic reps generated from your own AI sessions: hand-trace what the AI wrote, find the counterexample, state the invariant — never given the answer. Practice tracing and debugging your own shipped code, with a Brain Leak Report showing which decisions you accepted without understanding.
 
 ### [agent-bazaar](https://github.com/sunwen1983/agent-bazaar) — a browser agent marketplace
 
