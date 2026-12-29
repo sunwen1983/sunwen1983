@@ -6,7 +6,7 @@ Senior Software Engineer — backend systems & AI agent infrastructure. I build 
 
 📍 Austin, TX &nbsp;·&nbsp; 💼 Open to senior backend / AI infra roles (remote)
 
-**Now:** mcpgate Cloud is live with paid plans; shipping the Gate universe (mcpgate · ProofGate · AuditGate) and Cognitive Gym, plus [agent-bazaar](https://github.com/sunwen1983/agent-bazaar) for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) (deadline Jan 11, 2027).
+**Now:** mcpgate Cloud is live with paid plans and gatekeeper controls (per-key tool policy + hash-chained evidence receipts); shipping the Gate universe (mcpgate · ProofGate · AuditGate), [Cognitive Gym](https://cognitive-gym.fly.dev) is live, and [agent-bazaar](https://gate-bazaar.pages.dev) is deployed for the [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) (deadline Jan 11, 2027).
 
 ## 🔭 What I'm building now
 
@@ -16,7 +16,8 @@ MCP servers are easy to write; the production layer around them didn't exist, so
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/mcpgate?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/mcpgate?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/mcpgate?style=flat-square)
 
-- 🚀 Cloud live at [mcpgate-cloud.fly.dev](https://mcpgate-cloud.fly.dev) (multi-tenant gateway, GitHub OAuth) · published on the MCP Registry · one-line install on [HOL](https://hol.org/registry/plugins/sunwen1983%2Fmcpgate)
+- 🚀 Cloud live at [mcpgate-cloud.fly.dev](https://mcpgate-cloud.fly.dev) (multi-tenant gateway, GitHub OAuth, Stripe billing) · published on the MCP Registry · one-line install on [HOL](https://hol.org/registry/plugins/sunwen1983%2Fmcpgate)
+- 🛡️ Gatekeeper controls: per-key tool policy (allow / deny / confirm-required, deny wins) with hash-chained SHA-256 evidence receipts for every decision — deterministic enforcement, no model in the allow/deny path
 - 📚 Listed in [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · [Glama](https://glama.ai/mcp/servers/sunwen1983/mcpgate) · [freemcp.space](https://freemcp.space/wensun1217/mcpgate) (verified ✅)
 
 ### [ProofGate](https://github.com/sunwen1983/proofgate) — SMT-verified contracts for AI agent tool calls
@@ -27,15 +28,15 @@ Rattle proves code correct at the language level; ProofGate verifies agent tool 
 
 ### [AuditGate](https://github.com/sunwen1983/auditgate) — free MCP/skills supply-chain scanner
 
-One command finds what your AI agent can do that nobody approved: write-access database servers with no confirmation gate, plaintext API keys in MCP configs, shell access hiding in innocent servers, unpinned packages, skill instructions that tell the agent to hide actions from you. Apache-2.0, CI-friendly exit codes, secrets redacted.
+One command finds what your AI agent can do that nobody approved: write-access database servers with no confirmation gate, plaintext API keys in MCP configs, shell access hiding in innocent servers, unpinned packages, skill instructions that tell the agent to hide actions from you. Apache-2.0, CI-friendly exit codes, secrets redacted. Listed in [awesome-ai-agent-governance](https://github.com/systempromptio/awesome-ai-agent-governance).
 
 ### [Cognitive Gym](https://github.com/sunwen1983/cognitive-gym) — AI that refuses to think for you
 
-Daily Socratic reps generated from your own AI sessions: hand-trace what the AI wrote, find the counterexample, state the invariant — never given the answer. Practice tracing and debugging your own shipped code, with a Brain Leak Report showing which decisions you accepted without understanding.
+Daily Socratic reps generated from your own AI sessions: hand-trace what the AI wrote, find the counterexample, state the invariant — never given the answer. Practice tracing and debugging your own shipped code, with a Brain Leak Report showing which decisions you accepted without understanding. Live at [cognitive-gym.fly.dev](https://cognitive-gym.fly.dev).
 
 ### [agent-bazaar](https://github.com/sunwen1983/agent-bazaar) — a browser agent marketplace
 
-Agents from different websites discover, verify, and team up live in the browser — with mcpgate as the MCP tool backend. Building for the Open Agentic Web Challenge (deadline Jan 11, 2027).
+Agents from different websites discover, verify, and team up live in the browser — with mcpgate as the MCP tool backend. Live demo at [gate-bazaar.pages.dev](https://gate-bazaar.pages.dev): consent-first contact, Ed25519 peer verification (tampered peers refused, fail closed), no-key demo mode. Building for the Open Agentic Web Challenge (deadline Jan 11, 2027).
 
 ![Stars](https://img.shields.io/github/stars/sunwen1983/agent-bazaar?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/sunwen1983/agent-bazaar?style=flat-square) ![License](https://img.shields.io/github/license/sunwen1983/agent-bazaar?style=flat-square)
 
