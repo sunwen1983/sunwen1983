@@ -18,6 +18,7 @@ MCP servers are easy to write; the production layer around them didn't exist, so
 
 - 🚀 Cloud live at [mcpgate-cloud.fly.dev](https://mcpgate-cloud.fly.dev) (multi-tenant gateway, GitHub OAuth, Stripe billing) · published on the MCP Registry · one-line install on [HOL](https://hol.org/registry/plugins/sunwen1983%2Fmcpgate)
 - 🛡️ Gatekeeper controls: per-key tool policy (allow / deny / confirm-required, deny wins) with hash-chained SHA-256 evidence receipts for every decision — deterministic enforcement, no model in the allow/deny path
+- 💸 CostGate: per-key budgets with circuit breaker and burn-rate projection · 🔐 SecretGate: deterministic secret scanning on every tools/call (warn / block / redact per key, receipts never contain the secret)
 - 📚 Listed in [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) · [Glama](https://glama.ai/mcp/servers/sunwen1983/mcpgate) · [freemcp.space](https://freemcp.space/wensun1217/mcpgate) (verified ✅)
 
 ### [ProofGate](https://github.com/sunwen1983/proofgate) — SMT-verified contracts for AI agent tool calls
@@ -28,7 +29,7 @@ Rattle proves code correct at the language level; ProofGate verifies agent tool 
 
 ### [AuditGate](https://github.com/sunwen1983/auditgate) — free MCP/skills supply-chain scanner
 
-One command finds what your AI agent can do that nobody approved: write-access database servers with no confirmation gate, plaintext API keys in MCP configs, shell access hiding in innocent servers, unpinned packages, skill instructions that tell the agent to hide actions from you. Apache-2.0, CI-friendly exit codes, secrets redacted. Listed in [awesome-ai-agent-governance](https://github.com/systempromptio/awesome-ai-agent-governance).
+One command finds what your AI agent can do that nobody approved: write-access database servers with no confirmation gate, plaintext API keys in MCP configs, shell access hiding in innocent servers, unpinned packages, skill instructions that tell the agent to hide actions from you. New: `auditgate diff-scope` emits a deterministic receipt of what an agent actually changed — deleted files/symbols/tests and out-of-scope edits — so silent deletions can't hide in the summary. Apache-2.0, CI-friendly exit codes, secrets redacted. Listed in [awesome-ai-agent-governance](https://github.com/systempromptio/awesome-ai-agent-governance) and [awesome-cybersecurity-agentic-ai](https://github.com/raphabot/awesome-cybersecurity-agentic-ai).
 
 ### [Cognitive Gym](https://github.com/sunwen1983/cognitive-gym) — AI that refuses to think for you
 
